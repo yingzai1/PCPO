@@ -1,3 +1,9 @@
+# 训练入口文件
+
+# 训练的主入口
+# 负责初始化模型、配置和启动训练进程
+# 支持单GPU和多GPU（FSDP）训练
+
 import torch
 torch.backends.cuda.matmul.allow_tf32 = True
 import torch.nn as nn
